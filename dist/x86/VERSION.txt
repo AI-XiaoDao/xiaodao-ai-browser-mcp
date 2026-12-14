@@ -1,9 +1,9 @@
-Xiaodao AI-Browser MCP Server v3.3.9 (x86)
-Build date: 2026-11-25
+Xiaodao AI-Browser MCP Server v3.4.0 (x86)
+Build date: 2026-12-15
 Tool count: 351
-EXE size: 8,677,888 bytes
-EXE MD5: 912CAA80DEB9A3F7AAA08493B179786C
-EXE SHA256: 46EE0E36AD7E834B5382BC5E6E3E1CFB1EDB4A411620985CBE04624CDF3A6B0F
+EXE size: 8,702,976 bytes
+EXE MD5: 7ABC628056F26DA3A799BD6203D884B3
+EXE SHA256: C746178EE8D2EA30E354D14750FCE52877A4A64B7AE36006E5B14D93217DC253
 
 Run: AI-Fbowser-Mcp.exe --print-config
-Full package includes CEF runtime, locales, docs, assets and workflows.
+Full package includes CEF runtime, locales, assets and workflows.
