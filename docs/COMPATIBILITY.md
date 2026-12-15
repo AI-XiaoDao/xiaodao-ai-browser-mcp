@@ -1,10 +1,11 @@
 ﻿# 兼容性 / Compatibility
 
-## 客户端（协议级矩阵基线，2026-09-19 实测 7/7 通过）
+## 客户端（协议级矩阵基线，2026-09-19 实测 7/7 通过；v3.4.1 增加 2026-07-28 严格客户端）
 | 维度 | 变体 | 结果 |
 |---|---|---|
 | 帧风格 | 标准 Content-Length(CRLF) / 仅 LF / 裸行 JSON | 均：握手 + tools/list(351) + 真实工具调用 ✅ |
 | 协议版本 | 2024-11-05 / 2025-06-18 / 伪造版本 | 均可握手并服务（不按版本拒绝）✅ |
+| 2026-07-28 严格校验 | DSH 内置 MCP 客户端（@modelcontextprotocol/client 2.2.0） | 连接成功，tools/list(351) / resources/list(33) / prompts/list(4) 均通过 ✅ |
 | 握手丰富度 | 带 capabilities.roots/sampling + clientInfo | ✅ |
 
 > 边界：以上是**协议级**矩阵（把客户端抽象为帧风格与握手变体）。Claude Desktop / Cursor / Trae 等 GUI 客户端需各自安装后用 --print-config 的配置实测，本表**不替代**真实客户端验证。

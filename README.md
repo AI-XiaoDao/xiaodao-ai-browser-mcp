@@ -23,13 +23,13 @@
 Windows 本地浏览器自动化 MCP 服务端 —— **Google Chromium / CEF** 内核、仅 stdio 通道（`--mcp-stdio`）、**351** 个工具。
 A local browser-automation MCP server for Windows (Chromium/CEF, stdio-only, 351 tools).
 
-**最新版本 / Latest: `v3.4.0`** → 见 [Releases](../../releases)。本仓发布成品；源码维护在 `AI-XiaoDao/xiaodao-ai-browser-mcp-src`。
+**最新版本 / Latest: `v3.4.1`** → 见 [Releases](../../releases)。本仓发布成品；源码维护在 `AI-XiaoDao/xiaodao-ai-browser-mcp-src`。
 
 ## 快速下载 / Quick download
 | 系统 | 选择 | 包内内容 |
 |---|---|---|
-| 64 位 Windows 10/11 | `xiaodao-ai-browser-mcp-v3.4.0-x64.zip` | 351 工具 + 完整 64 位 CEF 运行库 + 图标与配置 |
-| 32 位 Windows 10/11 | `xiaodao-ai-browser-mcp-v3.4.0-x86.zip` | 351 工具 + 完整 32 位 CEF 运行库 + 图标与配置 |
+| 64 位 Windows 10/11 | `xiaodao-ai-browser-mcp-v3.4.1-x64.zip` | 351 工具 + 完整 64 位 CEF 运行库 + 图标与配置 |
+| 32 位 Windows 10/11 | `xiaodao-ai-browser-mcp-v3.4.1-x86.zip` | 351 工具 + 完整 32 位 CEF 运行库 + 图标与配置 |
 
 不要混用两个包：CEF、sqlite 与原生 DLL 都有位数要求。
 
@@ -54,16 +54,16 @@ A local browser-automation MCP server for Windows (Chromium/CEF, stdio-only, 351
 ## 资产 / Release assets
 | 文件 | 说明 |
 |---|---|
-| `xiaodao-ai-browser-mcp-v3.4.0-x64.zip` | 64 位成品（351 工具，完整 CEF 运行库 + 图标与配置；171,445,277 B；MD5 `F4203A4151BBED766FA3BC79BDD1AC55`；内层 exe MD5 `0E4A96BA87942295D8AFF32487708ECA`，10,531,840 B） |
-| `xiaodao-ai-browser-mcp-v3.4.0-x86.zip` | 32 位成品（351 工具，完整 32 位 CEF 运行库 + 图标与配置；148,572,815 B；MD5 `DC1138A09638362166639DB6CE103E50`；内层 exe MD5 `7ABC628056F26DA3A799BD6203D884B3`，8,702,976 B） |
+| `xiaodao-ai-browser-mcp-v3.4.1-x64.zip` | 64 位成品（351 工具，完整 CEF 运行库 + 图标与配置；171,446,251 B；MD5 `69B4A450368CADE93602AB28ADFB934C`；内层 exe MD5 `BEB858A559B1D7182C3A94D26FA1517D`，10,533,888 B） |
+| `xiaodao-ai-browser-mcp-v3.4.1-x86.zip` | 32 位成品（351 工具，完整 32 位 CEF 运行库 + 图标与配置；148,573,743 B；MD5 `C1F9770B90D0A38E76A0D7049535BBB4`；内层 exe MD5 `CC5548568D0ECD529A7D411E1A320DFF`，8,704,512 B） |
 | `00-checksums-sha256-md5.csv` | 全部发布资产的 MD5 + SHA256 |
 
 ## 验收（机对机） / Verification
-`v3.4.0` 最终构建：x64 与 x86 均为 **0 错误、0 警告**；x64 `sweep` 351/351、`frames` 10/10、`transport` 3/3、`pool` 4/4、`cdp` 4/4；x86 `sweep` 351/351、`frames` 10/10、`cdp` 4/4。运行时升级至 FBrowser 5.42.61，工具数保持 351。
+`v3.4.1` 最终构建：x64 与 x86 均为 **0 错误、0 警告**；x64/x86 `sweep` 351/351、`frames` 10/10、`cdp` 4/4；x64 `transport` 3/3、`pool` 4/4；MCP 2026-07-28 缓存字段探针 x64/x86 通过；DSH 内置 MCP 客户端连接 x64 测试成功（351 工具 / 33 资源 / 4 提示）。工具数保持 351。
 
-- 协议级客户端矩阵基线 **7/7**、`transport` **3/3**（2026-09-19 实测；套件随仓发布，可复跑），当前构建 `tools/list` 实测 **351** 个工具。
+- 协议级客户端矩阵基线 **7/7**（2026-09-19 实测；套件随仓发布，可复跑），当前构建 `tools/list` 实测 **351** 个工具；v3.4.1 另通过 **MCP 2026-07-28** 严格客户端（DSH）验证。
 - 欢迎页已重构为“快速接入 / 核心能力 / 兼容性 / 关于”结构；接入说明覆盖 Cursor、Claude Desktop、Codex、Cline、Windsurf、Trae、Cherry Studio、Roo Code、DeepSeek Harness、WorkBuddy 等。真实 GUI 客户端需按各自环境用 `--print-config` 实测。
-v3.4.0 变更见 [CHANGELOG-v3.4.0.md](CHANGELOG-v3.4.0.md)，v3.3.9 见 [CHANGELOG-v3.3.9.md](CHANGELOG-v3.3.9.md)，v3.3.8 见 [CHANGELOG-v3.3.8.md](CHANGELOG-v3.3.8.md)，v3.3.7 见 [CHANGELOG-v3.3.7.md](CHANGELOG-v3.3.7.md)；v3.3.4 审计档案见 [docs/AUDIT-3.3.4.md](docs/AUDIT-3.3.4.md)。
+v3.4.1 变更见 [CHANGELOG-v3.4.1.md](CHANGELOG-v3.4.1.md)，v3.4.0 变更见 [CHANGELOG-v3.4.0.md](CHANGELOG-v3.4.0.md)，v3.3.9 见 [CHANGELOG-v3.3.9.md](CHANGELOG-v3.3.9.md)，v3.3.8 见 [CHANGELOG-v3.3.8.md](CHANGELOG-v3.3.8.md)，v3.3.7 见 [CHANGELOG-v3.3.7.md](CHANGELOG-v3.3.7.md)；v3.3.4 审计档案见 [docs/AUDIT-3.3.4.md](docs/AUDIT-3.3.4.md)。
 
 ## 已知边界 / Known limits
 
@@ -79,8 +79,8 @@ v3.4.0 变更见 [CHANGELOG-v3.4.0.md](CHANGELOG-v3.4.0.md)，v3.3.9 见 [CHANGE
 
 ```
 README.md                  本文件（中英双语）
-dist/x64/AI-Fbowser-Mcp.exe  v3.4.0 64 位 exe 本体
-dist/x86/AI-Fbowser-Mcp.exe  v3.4.0 32 位 exe 本体
+dist/x64/AI-Fbowser-Mcp.exe  v3.4.1 64 位 exe 本体
+dist/x86/AI-Fbowser-Mcp.exe  v3.4.1 32 位 exe 本体
 docs/QUICKSTART_ZH.md     快速上手（中文）
 docs/QUICKSTART_EN.md     Quick Start (English)
 docs/CHANGELOG.md         更新日志
